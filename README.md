@@ -25,4 +25,10 @@
 <p align="center"><img width="400" height="50" alt="image" src="https://github.com/user-attachments/assets/67654525-6e8a-4f3c-afa0-865794829884" />
 </p>
 
-<p align="center">Still a WIP</p>
+<p align="center"><img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/e797e60b-69cb-4d69-85f6-18d51f62f45f" />
+⊹ ࣪ ˖ ᴅɴɪ : Basic DNI Criteria , js don't be weird <img width="15" height="15" alt="image" src="https://github.com/user-attachments/assets/9b12df23-6726-4659-9484-18f199d3ab3c" />
+</p>
+<p align="center">⊹ ࣪ ˖ Others : Friend requests will be ignore unless informed beforehand ⋆˚࿔ <img width="38" height="47" alt="image" src="https://github.com/user-attachments/assets/1679cd67-8917-4f41-8130-926bc39aa7fe" />
+</p>
+
+Wip again. . .
