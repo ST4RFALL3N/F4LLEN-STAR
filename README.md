@@ -31,4 +31,4 @@
 <p align="center">⊹ ࣪ ˖ Others : Friend requests will be ignore unless informed beforehand ⋆˚࿔ <img width="38" height="47" alt="image" src="https://github.com/user-attachments/assets/1679cd67-8917-4f41-8130-926bc39aa7fe" />
 </p>
 
-Wip again. . .
+<p align="center">Strawpage > </p>
